@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deniz in Tanıtım Sayfası</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Merhaba Ben Deniz!</h1>
+        <h4>Bu Benim tanıtım Sayfam</h4>
+        <img src="images/user-blue-gradient_78370-4692.jpg" alt="Deniz'in Profil Fotoğrafı" class="profil">
+        <p>Merhaba! Ben web geliştirme öğrenmeye yeni başlayan biriyim. HTML ve CSS Öğrenmeye Çalışıyorum ve kendimi bu konularda geliştiriyorum!</p>
+        <a href="#" class="btn">Benimle İletişime Geç</a>
+    </div>
+
+    <div class="socials">
+    <h2>Beni Takip Et</h2>
+    <div class="icons">
+        <a href="https://instagram.com/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+        </a>
+        <a href="https://github.com/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/2111/2111432.png" alt="GitHub">
+        </a>
+        <a href="https://x.com/" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="X (Twitter)">
+        </a>
+    </div>
+</div>
+
+<div>
+    <a href="#" class="instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" class="twitter"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="#" class="youtube"><i class="fa-brands fa-youtube"></i></a>
+</div>
+
+<button class="glow-btn" onclick="tesekkur()">Beni Takip Et</button>
+
+<p id="mesaj" style="color: white; font-size: 18px; margin-top: 15px;"></p>
+
+<script>
+function tesekkur() {
+    const p = document.getElementById("mesaj");
+    p.innerText = "Teşekkürler krall! 👑";
+
+    p.style.opacity = 0;
+    setTimeout(() => {
+        p.style.transition = "opacity 0.5s ease";
+        p.style.opacity = 1;
+    }, 100);
+}
+</script>
+</script>
+
+<div class="ikonlar">
+  <a href="#"><img src="images/facebook.png" alt="Facebook"></a>
+  <a href="#"><img src="images/WhatsApp.svg.webp" alt="whatsapp"></a>
+  <a href="#"><img src="images/vector-circle-youtube-logo-collection-with-flat-design_534308-21669.jpg" alt="youtube"></a>
+</div>
+
+<section class="hakkımda">
+    <h2>Hakkımda</h2>
+    <p>
+        Merhaba! Ben Deniz, web geliştirmeye yeni başlayan ama öğrenmeye hevesli biriyim.  
+    HTML, CSS ve JavaScript ile kendi projelerimi oluşturmaktan keyif alıyorum.  
+    Boş zamanlarımda futbol oynamayı, teknolojiyle uğraşmayı ve yeni şeyler denemeyi severim.
+    </p>
+</section>
+
+<section class="yetenekler">
+    <h2>Yeteneklerim</h2>
+    <div class="bar">
+        <span>HTML</span>
+        <div class="progress"><div class="fill html"></div></div>
+    </div>
+
+    <div class="bar">
+        <span>CSS</span>
+        <div class="progress"><div class="fill css"></div></div>
+  </div>
+    </div>
+
+    <div class="bar">
+        <span>JavaScript</span>
+    <div class="progress"><div class="fill js"></div></div>
+    </div>
+
+    <div class="bar">
+        <span>Futbol Yeteneği ⚽</span>
+    <div class="progress"><div class="fill futbol"></div></div>
+    </div>
+</section>
+
+<section class="projects">
+    <h2>Projelerim</h2>
+    <div class="project-container">
+    <div class="project-card">
+      <h3>Portfolio Sitesi</h3>
+      <p>Kişisel web sitemin ilk versiyonu.</p>
+    </div>
+    <div class="project-card">
+      <h3>Restoran Menü</h3>
+      <p>HTML & CSS ile basit menü tasarımı.</p>
+    </div>
+    <div class="project-card">
+      <h3>Hava Durumu Uygulaması</h3>
+      <p>API kullanarak şehirlerin hava durumunu gösteren uygulama.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contanct">
+    <h2>iletişim</h2>
+    <form>
+    <input type="text" placeholder="Ad Soyad" required>
+    <input type="email" placeholder="E-posta" required>
+    <textarea placeholder="Mesajınız..." rows="5" required></textarea>
+    <button type="submit">Gönder</button>
+    </form>
+</section>
+</body>
+</html>
